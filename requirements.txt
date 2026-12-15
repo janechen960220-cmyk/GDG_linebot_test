@@ -6,4 +6,4 @@ gunicorn
 pymongo
 imgurpython
 requests
-google-generativea
+google-generativeai
